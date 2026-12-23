@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joy-sassy-and-classy.pages.dev/sitemap.xml
